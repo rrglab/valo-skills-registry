@@ -14,4 +14,4 @@ python -m pytest -q
 python examples/demo.py
 ```
 
-Python 3.11+. No runtime dependencies. The advisory check concerns declared metadata only; it does not verify source integrity, reviewer identity, actual validation evidence or fresh authorization. Requests with unsupported constraints are reported as gaps rather than silently broadened. AI agents: read AGENTS.md. MIT.
+Python 3.11+. No runtime dependencies. The advisory check concerns declared metadata only; it does not verify source integrity, reviewer identity, actual validation evidence or fresh authorization. Requests with unsupported constraints are reported as gaps rather than silently broadened. AI agents: start with [AGENTS.md](AGENTS.md). MIT.
